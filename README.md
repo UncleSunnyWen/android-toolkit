@@ -66,7 +66,7 @@ val json = Api(listOf(User("Tom"))).toJson()
 val api: Api<List<User>>? = json.fromJson()
 ```
 
-📘 文档：[`doc/moshi-util.md`](doc/moshi-util.md)
+📘 文档：[`doc/MoshiUtil.md`](doc/MoshiUtil.md)
 
 ---
 
@@ -88,7 +88,7 @@ object UserPrefs : PreferenceStore("user") {
 }
 ```
 
-📘 文档：[`doc/preference-store.md`](doc/preference-store.md)
+📘 文档：[`doc/PreferenceStore.md`](doc/PreferenceStore.md)
 
 ---
 
@@ -108,7 +108,7 @@ Timber.d("User loaded")
 Timber.e(e, "Login error")
 ```
 
-📘 文档：[`doc/timber-util.md`](doc/timber-util.md)
+📘 文档：[`doc/TimberUtil.md`](doc/TimberUtil.md)
 
 ---
 
